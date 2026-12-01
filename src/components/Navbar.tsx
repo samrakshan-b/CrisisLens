@@ -39,12 +39,13 @@ export const Navbar: React.FC<NavbarProps> = ({
           <Globe className="w-4 h-4 text-sky-400" />
           <span className="text-xs text-zinc-400 font-medium">Active Incident:</span>
           <select
+            aria-label="Active disaster incident selector"
             value={activeIncident.id}
             onChange={(e) => {
               const found = incidents.find((i) => i.id === e.target.value);
               if (found) onSelectIncident(found);
             }}
-            className="bg-zinc-900 text-xs text-zinc-200 border border-zinc-700 rounded px-2 py-1 focus:outline-none focus:border-sky-500"
+            className="bg-zinc-900 text-xs text-zinc-200 border border-zinc-700 rounded px-2 py-1 focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500"
           >
             {incidents.map((inc) => (
               <option key={inc.id} value={inc.id}>
