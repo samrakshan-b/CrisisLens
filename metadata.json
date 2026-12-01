@@ -1,0 +1,6 @@
+{
+  "name": "CrisisLens AI - Disaster Assessment & Emergency Response",
+  "description": "Agentic AI-powered disaster assessment, UAV/satellite imagery intelligence, damage estimation, spatial reasoning, and optimal routing using OpenStreetMap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
